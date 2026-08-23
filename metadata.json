@@ -1,0 +1,6 @@
+{
+  "name": "Invensis Learning Platform",
+  "description": "Professional global training & certification platform with IP auto-localization, Google Drive curriculum sync, and integrated backend CRM & SEO Management Portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
