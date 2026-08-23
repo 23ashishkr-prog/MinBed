@@ -184,14 +184,6 @@ export const Hero: React.FC<HeroProps> = ({
               <span>{t.corporateTraining || 'Corporate Upskilling'}</span>
             </button>
 
-            <button
-              id="hero-drive-sync-btn"
-              onClick={onOpenDriveModal}
-              className="bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold px-4 py-2.5 rounded-lg text-xs border border-slate-200 transition-colors flex items-center space-x-1.5"
-            >
-              <FolderGit2 className="w-4 h-4 text-blue-600" />
-              <span className="text-slate-800">{t.driveDataHub || 'Drive Data Hub'}</span>
-            </button>
           </div>
 
           {/* Key Value Metric Badges */}

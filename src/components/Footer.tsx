@@ -19,7 +19,6 @@ import { Translations } from '../services/i18n';
 
 interface FooterProps {
   onSelectCategory: (category: CourseCategory) => void;
-  onOpenDriveModal: () => void;
   onOpenQuoteModal: () => void;
   onOpenIpModal?: () => void;
   onOpenPaymentInfo?: () => void;

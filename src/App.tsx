@@ -591,27 +591,13 @@ export function App() {
   return (
     <div className="min-h-screen flex flex-col bg-slate-50 font-sans text-slate-900 selection:bg-blue-600 selection:text-white">
       
-      {/* Dynamic IP Location & Currency Auto-Detection Banner */}
-      <IpLocationBanner
-        locationInfo={locationInfo}
-        selectedLanguage={selectedLanguage}
-        selectedCurrency={selectedCurrency}
-        onOpenIpModal={() => setIsIpModalOpen(true)}
-        onDismiss={handleDismissBanner}
-        isDismissed={isIpBannerDismissed}
-        t={t}
-      />
-
       {/* Top Helpline, IP Geolocation Pill, Currency & Drive Sync Status Bar */}
       <Header
         selectedCurrency={selectedCurrency}
         onSelectCurrency={handleSelectCurrency}
         selectedLanguage={selectedLanguage}
         onSelectLanguage={handleSelectLanguage}
-        locationInfo={locationInfo}
-        onOpenIpModal={() => setIsIpModalOpen(true)}
         user={user}
-        onOpenDriveModal={() => setIsDriveModalOpen(true)}
         onGoogleSignIn={handleGoogleSignIn}
         onLogout={handleLogout}
         onOpenAdmin={handleOpenAdminCRM}
@@ -630,7 +616,6 @@ export function App() {
         courses={courses}
         onSelectCourse={handleSelectCourse}
         onOpenQuoteModal={() => setIsQuoteModalOpen(true)}
-        onOpenDriveModal={() => setIsDriveModalOpen(true)}
         onSearchFocus={handleSearchFocus}
         onOpenAdmin={handleOpenAdminCRM}
         t={t}
